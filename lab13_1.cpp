@@ -44,4 +44,4 @@ void stat(const double A[], int N, double B[]) {
     B[3] = N / harm;
     B[4] = maxVal;
     B[5] = minVal;
-}
+} 
